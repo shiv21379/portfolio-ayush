@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <meta name="description" content="Ayush Vishwakarma - Computer Science Portfolio showcasing skills, projects, and experience">
+    <meta name="theme-color" content="#121212">
+    <title>Ayush Vishwakarma | Computer Science Portfolio</title>
+    
+    <!-- Preload critical assets -->
+    <link rel="preload" href="css/style.css" as="style">
+    <link rel="preload" href="js/main.js" as="script">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" as="font" crossorigin>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand neon-text" href="#page-top">AYUSH</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="fas fa-bars ms-1"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarResponsive">
+                <ul class="navbar-nav mx-auto py-4 py-lg-0">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#highlights">Highlights</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+                <div class="d-flex align-items-center">
+                    <div class="theme-switch me-3">
+                        <i class="fas fa-circle"></i>
+                    </div>
+                    <a href="/resume_ayush.pdf" target="_blank" class="btn btn-primary btn-sm">Download Resume <i class="fas fa-download ms-1"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 order-lg-2 text-center" data-aos="fade-left">
+                    <div class="profile-img" id="profileImg">
+                        <img src="img/profile.png" alt="Ayush Vishwakarma" class="img-fluid" id="profilePic" onerror="this.style.display='none'; this.parentElement.classList.add('empty');">
+                    </div>
+                </div>
+                <div class="col-lg-6 order-lg-1" data-aos="fade-right">
+                    <h2>Hello, I'm</h2>
+                    <h1 class="neon-text">Ayush Vishwakarma</h1>
+                    <p>And I'm a <span class="typed-text-output neon-text-secondary"></span></p>
+                    <div class="typed-text d-none">Computer Science Student, Web Developer, AI Enthusiast, Problem Solver</div>
+                    <p class="lead">Passionate about creating innovative solutions through code.</p>
+                    
+                    <div class="social-icons mt-4">
+                        <a href="https://github.com/shiv21379" target="_blank" class="me-3"><i class="fab fa-github"></i></a>
+                        <a href="http://www.linkedin.com/in/ayush-vishwakarma-0a0b38263" target="_blank" class="me-3"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://www.instagram.com/_uniqueboy27/" target="_blank" class="me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="mailto:theayushvishwakarma@gmail.com" target="_blank" class="me-3"><i class="fas fa-envelope"></i></a>
+                    </div>
+                    
+                    <div class="btn-container">
+                        <a href="#contact" class="btn btn-outline-light">Contact Me</a>
+                        <a href="#projects" class="btn btn-outline-light">View Projects</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Stats Counter -->
+            <div class="row">
+                <div class="col-12">
+                    <div class="stats-counter">
+                        <div class="stat-item">
+                            <div class="stat-number">2<span>+</span></div>
+                            <div class="stat-text">Years of experience</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">10<span>+</span></div>
+                            <div class="stat-text">Projects completed</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">5<span>+</span></div>
+                            <div class="stat-text">Technologies mastered</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">10<span>+</span></div>
+                            <div class="stat-text">Certifications </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Section Divider -->
+    <div class="section-divider"></div>
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="section-title text-center mb-5" data-aos="fade-up">
+                <h2 class="neon-text">About Me</h2>
+                <div class="line"></div>
+            </div>
+            <div class="row">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <h3 class="neon-text-secondary">Hello, I'm Ayush Vishwakarma</h3>
+                    <p class="lead">I transform complex challenges into elegant, efficient solutions through code.</p>
+                    
+                    <p>As a Computer Science student with a focus on full-stack development and AI, I blend technical expertise with creative problem-solving to build innovative applications that make a difference.</p>
+                    
+                    <p>My technical expertise includes Python, Web Development, and Cloud Computing, and I have earned certifications from Google, IBM, and Samsung Innovation Campus. I specialize in Full-Stack Web Development using frameworks like ReactJS, NodeJS, and Flask.</p>
+                    
+                    <p>When I'm not coding, you'll find me contributing to open-source projects, mentoring fellow developers.</p>
+                    
+                    <div class="mt-4 d-flex gap-3">
+                        <a href="/resume.pdf" target="_blank" class="btn btn-primary"><i class="fas fa-download me-2"></i>Resume</a>
+                        <a href="#projects" class="btn btn-outline-light"><i class="fas fa-code me-2"></i>View Work</a>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="about-info">
+                        <div class="about-image-container">
+                            <div class="about-image">
+                                <img src="img/about-me.jpg" alt="Ayush Vishwakarma" class="img-fluid rounded">
+                            </div>
+                            <div class="image-caption text-center mt-3">
+                                <p><i class="fas fa-quote-left me-2"></i>Turning ideas into reality through code<i class="fas fa-quote-right ms-2"></i></p> 
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Divider -->
+    <div class="section-divider"></div>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-5">
+        <div class="container">
+            <div class="section-title text-center mb-5" data-aos="fade-up">
+                <h2 class="neon-text">My Skills</h2>
+                <div class="line"></div>
+            </div>
+            <div class="row">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <h3 class="neon-text-secondary">Technical Skills</h3>
+                    <div class="skill-item">
+                        <div class="d-flex justify-content-between">
+                            <h6>HTML/CSS</h6>
+                            <h6>90%</h6>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar" role="progressbar" style="width: 90%" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="d-flex justify-content-between">
+                            <h6>JavaScript</h6>
+                            <h6>85%</h6>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar" role="progressbar" style="width: 85%" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="d-flex justify-content-between">
+                            <h6>Python</h6>
+                            <h6>80%</h6>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar" role="progressbar" style="width: 80%" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="d-flex justify-content-between">
+                            <h6>Java</h6>
+                            <h6>75%</h6>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar" role="progressbar" style="width: 75%" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="d-flex justify-content-between">
+                            <h6>React</h6>
+                            <h6>70%</h6>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar" role="progressbar" style="width: 70%" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <h3 class="neon-text-secondary">Other Skills</h3>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="skill-badge">
+                                <i class="fas fa-database"></i>
+                                <h5>Database Management</h5>
+                                <p>SQL, MongoDB</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="skill-badge">
+                                <i class="fas fa-code-branch"></i>
+                                <h5>Version Control</h5>
+                                <p>Git, GitHub</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="skill-badge">
+                                <i class="fas fa-mobile-alt"></i>
+                                <h5>Mobile Development</h5>
+                                <p>React Native</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="skill-badge">
+                                <i class="fas fa-brain"></i>
+                                <h5>Machine Learning</h5>
+                                <p>TensorFlow, PyTorch</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="skill-badge">
+                                <i class="fas fa-server"></i>
+                                <h5>Backend Development</h5>
+                                <p>Node.js, Express</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="skill-badge">
+                                <i class="fas fa-cloud"></i>
+                                <h5>Cloud Services</h5>
+                                <p>AWS, Firebase</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Divider -->
+    <div class="section-divider"></div>
+
+    <!-- Education Section -->
+    <section id="education" class="py-5 timeline-section">
+        <div class="container">
+            <div class="section-title text-center" data-aos="fade-up">
+                <h2 class="neon-text">Education</h2>
+                <div class="section-divider mx-auto"></div>
+            </div>
+            
+            <div class="vertical-timeline" data-aos="fade-up">
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>B.Tech in Computer Science and Engineering</h3>
+                        <h4>Deen Dayal Upadhaya Gorakhpur University, Gorakhpur</h4>
+                        <div class="date">2022 - 2026</div>
+                        <p><strong>Relevant coursework:</strong> Data Structures and Algorithms, Database Systems, Web Development, Artificial Intelligence, Machine Learning, Computer Networks.</p>
+                        <p class="mt-2"><strong>CGPA :</strong> 8.11/10</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Senior Secondary, XII (CBSE)</h3>
+                        <h4>Christuraja School, Hata-Kushinagar</h4>
+                        <div class="date">2021 - 2022</div>
+                        <p>Completed senior secondary education with a focus on Physics, Chemistry, Mathematics, and Computer Science. Participated in various science exhibitions and programming competitions.</p>
+                        <p class="mt-2"><strong>Percentage :</strong> 80.0%</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>High School, X (CBSE)</h3>
+                        <h4>Christuraja School, Hata-Kushinagar</h4>
+                        <div class="date">2020 - 2021</div>
+                        <p>Completed high school education with distinction. Active participant in extracurricular activities including sports and mathematics olympiads.</p>
+                        <p class="mt-2"><strong>Percentage :</strong> 80.0%</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Divider -->
+    <div class="section-divider"></div>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-5">
+        <div class="container">
+            <div class="section-title text-center mb-5" data-aos="fade-up">
+                <h2 class="neon-text">My Projects</h2>
+                <div class="line"></div>
+            </div>
+            <div class="row">
+                <div class="col-md-6 col-lg-4 mb-4" data-aos="zoom-in">
+                    <div class="project-card">
+                        <div class="project-img">
+                            <img src="img/project1.png" alt="Project 1" class="img-fluid">
+                        </div>
+                        <div class="project-content">
+                            <h4 class="neon-text">E-Commerce Platform</h4>
+                            <p>A full-stack e-commerce website with user authentication, product catalog, shopping cart, and payment integration.</p>
+                            <div class="tech-stack">
+                                <span>React</span>
+                                <span>Node.js</span>
+                                <span>MongoDB</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://ecom-site-omega.vercel.app/" target="_blank" class="btn btn-sm btn-outline-primary"><i class="fas fa-link me-1"></i> Live Demo</a>
+                                <a href="https://github.com/shiv21379/ecommerce-site/" target="_blank" class="btn btn-sm btn-outline-secondary"><i class="fab fa-github me-1"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="project-card">
+                        <div class="project-img">
+                            <img src="img/project2.jpg" alt="Project 2" class="img-fluid">
+                        </div>
+                        <div class="project-content">
+                            <h4 class="neon-text-secondary">AI Image Recognition</h4>
+                            <p>A machine learning application that can identify objects in images using TensorFlow and a pre-trained model.</p>
+                            <div class="tech-stack">
+                                <span>Python</span>
+                                <span>TensorFlow</span>
+                                <span>Flask</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-sm btn-outline-primary"><i class="fas fa-link me-1"></i> Live Demo</a>
+                                <a href="#" class="btn btn-sm btn-outline-secondary"><i class="fab fa-github me-1"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="project-card">
+                        <div class="project-img">
+                            <img src="img/project3.webp" alt="Project 3" class="img-fluid">
+                        </div>
+                        <div class="project-content">
+                            <h4 class="neon-text">EduManage - School Management System</h4>
+                            <p>Full-stack School Management System (Admin/Teacher/Student dashboards, attendance & gradebook) with frontend deployed on Netlify; integrated with REST APIs and role-based auth.</p>
+                            <div class="tech-stack">
+                                <span>JavaScript</span>
+                                <span>React</span>
+                                <span>Firebase</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://eliteschooldemo.netlify.app/" target="_blank" class="btn btn-sm btn-outline-primary"><i class="fas fa-link me-1"></i> Live Demo</a>
+                                <a href="#" class="btn btn-sm btn-outline-secondary"><i class="fab fa-github me-1"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="project-card">
+                        <div class="project-img">
+                            <img src="img/project4.png" alt="Project 4" class="img-fluid">
+                        </div>
+                        <div class="project-content">
+                            <h4 class="neon-text-secondary">Medical FAQ Chatbot (RAG + Gemini API)</h4>
+                            <p>Built a RAG-based medical FAQ assistant using Gemini embeddings + ChromaDB, served via a Streamlit interface. Designed data pipeline, semantic search, and response generation.</p>
+                            <div class="tech-stack">
+                                <span>Python</span>
+                                <span>Langchain</span>
+                                <span>Streamlit</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://test-bot-20i5.onrender.com/" target="_blank" class="btn btn-sm btn-outline-primary"><i class="fas fa-link me-1"></i> Live Link</a>
+                                <a href="#" class="btn btn-sm btn-outline-secondary"><i class="fab fa-github me-1"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="project-card">
+                        <div class="project-img">
+                            <img src="img/project5.png" alt="Project 5" class="img-fluid">
+                        </div>
+                        <div class="project-content">
+                            <h4 class="neon-text">Social Media Dashboard</h4>
+                            <p>A dashboard that aggregates and displays social media metrics and analytics from multiple platforms.</p>
+                            <div class="tech-stack">
+                                <span>React</span>
+                                <span>Chart.js</span>
+                                <span>REST APIs</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-sm btn-outline-primary"><i class="fas fa-link me-1"></i> Live Demo</a>
+                                <a href="#" class="btn btn-sm btn-outline-secondary"><i class="fab fa-github me-1"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="project-card">
+                        <div class="project-img">
+                            <img src="img/project6.png" alt="Project 6" class="img-fluid">
+                        </div>
+                        <div class="project-content">
+                            <h4 class="neon-text-secondary">Fitness Tracker</h4>
+                            <p>A mobile application that helps users track their workouts, nutrition, and fitness goals.</p>
+                            <div class="tech-stack">
+                                <span style="font-size: 11px;">React Native</span>
+                                <span style="font-size: 11px;">NodeJS</span>
+                                <span style="font-size: 11px;">MongoDB</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://fitness-tracker-app-three.vercel.app/" target="_blank" class="btn btn-sm btn-outline-primary"><i class="fas fa-link me-1"></i> Live Link</a>
+                                <a href="https://github.com/shiv21379/fitness-tracker-app" target="_blank" class="btn btn-sm btn-outline-secondary"><i class="fab fa-github me-1"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Divider -->
+    <div class="section-divider"></div>
+
+    <!-- Highlights Section -->
+    <section id="highlights" class="py-5">
+        <div class="container">
+            <div class="section-title text-center mb-5" data-aos="fade-up">
+                <h2 class="neon-text">Highlights</h2>
+                <div class="line"></div>
+            </div>
+            <div class="row">
+                <!-- Highlight Card 1 -->
+                <div class="col-md-6 col-lg-4 mb-4" data-aos="zoom-in">
+                    <div class="project-card">
+                        <div class="project-img">
+                            <img src="img/highlight1.jpg" alt="Highlight 1" class="img-fluid">
+                        </div>
+                        <div class="project-content">
+                            <h4 class="neon-text">Google Cloud Swags</h4>
+                            <p>🎉 Excited to share that I've received some amazing swags from Google Cloud Arcade 2024 (January-June)! 🎁</p>
+                            <div class="tech-stack">
+                                <span>GCP</span>
+                                <span>AI</span>
+                                <span>Swags</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://www.linkedin.com/posts/ayush-vishwakarma-0a0b38263_googlecloud-google-cloudcomputing-activity-7234564399259074560-Ak6c?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEDGHXgBsZj3bQSUxTXBxfmSvSYI4L1weW0" target="_blank"" class="btn btn-sm btn-outline-primary"><i class="fas fa-trophy me-1"></i> View Post</a>
+                                <a href="https://drive.google.com/drive/folders/1sSg5gmkCB0zRxwPXwlRIGtw1KYd54QJK" target="_blank"" class="btn btn-sm btn-outline-secondary"><i class="fas fa-certificate me-1"></i> View Pictures</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Highlight Card 2 -->
+                <div class="col-md-6 col-lg-4 mb-4" data-aos="zoom-in">
+                    <div class="project-card">
+                        <div class="project-img">
+                            <img src="img/highlight2.jpeg" alt="Highlight 1" class="img-fluid">
+                        </div>
+                        <div class="project-content">
+                            <h4 class="neon-text">Google Certification</h4>
+                            <p>Completed the "Foundations: Data, Data, Everywhere" course, authorized by Google and offered through Coursera.</p>
+                            <div class="tech-stack">
+                                <span>Data</span>
+                                <span>AI</span>
+                                <span>Recognition</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://www.linkedin.com/posts/ayush-vishwakarma-0a0b38263_completion-certificate-for-foundations-data-activity-7236412166197628928-ErQ-?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEDGHXgBsZj3bQSUxTXBxfmSvSYI4L1weW0" target="_blank"" class="btn btn-sm btn-outline-primary"><i class="fas fa-trophy me-1"></i> View LinkedIn Post</a>
+                                <a href="https://lnkd.in/gmQV3wKW" target="_blank"" class="btn btn-sm btn-outline-secondary"><i class="fas fa-certificate me-1"></i> Certificate</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Highlight Card 3 -->
+                <div class="col-md-6 col-lg-4 mb-4" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="project-card">
+                        <div class="project-img">
+                            <img src="img/highlight3.jpg" alt="Highlight 2" class="img-fluid">
+                        </div>
+                        <div class="project-content">
+                            <h4 class="neon-text-secondary">Samsung Certification</h4>
+                            <p>Coding and Programming, Samsung Innovation Campus</p>
+                            <div class="tech-stack">
+                                <span>Python</span>
+                                <span>Coding</span>
+                                <span>AI</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://www.linkedin.com/posts/ayush-vishwakarma-0a0b38263_coding-programming-samsung-activity-7223816886529015809-K4fq?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEDGHXgBsZj3bQSUxTXBxfmSvSYI4L1weW0" target="_blank"" class="btn btn-sm btn-outline-primary"><i class="fas fa-trophy me-1"></i> View LinkedIn Post</a>
+                                <a href="img/highlight3.jpg" target="_blank" class="btn btn-sm btn-outline-secondary"><i class="fas fa-certificate me-1"></i> Certificate</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Highlight Card 4 -->
+                <div class="col-md-6 col-lg-4 mb-4" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="project-card">
+                        <div class="project-img">
+                            <img src="img/highlight4.jpg" alt="Highlight 2" class="img-fluid">
+                        </div>
+                        <div class="project-content">
+                            <h4 class="neon-text-secondary">Nielit Certification</h4>
+                            <p>'Machine Learning using Python', NIELIT Calicut</p>
+                            <div class="tech-stack">
+                                <span>Machine Learning</span>
+                                <span>Python</span>
+                                <span>AI</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://www.linkedin.com/posts/ayush-vishwakarma-0a0b38263_machinelearning-python-nielit-activity-7212271583569006592-9nci?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEDGHXgBsZj3bQSUxTXBxfmSvSYI4L1weW0"  target="_blank" class="btn btn-sm btn-outline-primary"><i class="fas fa-trophy me-1"></i> View LinkedIn Post</a>
+                                <a href="img/highlight4.jpg" target="_blank"" class="btn btn-sm btn-outline-secondary"><i class="fas fa-certificate me-1"></i> Certificate</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Highlight Card 5 -->
+                <div class="col-md-6 col-lg-4 mb-4" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="project-card">
+                        <div class="project-img">
+                            <img src="img/highlight5.jpg" alt="Highlight 3" class="img-fluid">
+                        </div>
+                        <div class="project-content">
+                            <h4 class="neon-text">Microsoft Certification</h4>
+                            <p>'CAREER ESSENTIALS IN GENERATIVE AI' learning path by Microsoft and LinkedIn! 🚀</p>
+                            <div class="tech-stack">
+                                <span>Generative AI</span>
+                                <span>Microsoft 365</span>
+                                <span>Computer Ethics</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://www.linkedin.com/posts/ayush-vishwakarma-0a0b38263_generativeai-artificialintelligence-linkedinlearning-activity-7214931844310421505-EFPR?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEDGHXgBsZj3bQSUxTXBxfmSvSYI4L1weW0" target="_blank"" class="btn btn-sm btn-outline-primary"><i class="fas fa-trophy me-1"></i> View LinkedIn Post</a>
+                                <a href="img/highlight5.jpg" target="_blank"" class="btn btn-sm btn-outline-secondary"><i class="fas fa-certificate me-1"></i> Certificate</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Divider -->
+    <div class="section-divider"></div>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-5 timeline-section">
+        <div class="container">
+            <div class="section-title text-center" data-aos="fade-up">
+                <h2 class="neon-text">Experience</h2>
+                <div class="section-divider mx-auto"></div>
+            </div>
+            
+            <div class="vertical-timeline" data-aos="fade-up">
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Web Development Intern</h3>
+                        <h4>Tech Solutions Inc.</h4>
+                        <div class="date">Nov 2024 - Present</div>
+                        <p>Developed responsive web applications using React.js and Node.js. Collaborated with senior developers to implement new features and fix bugs. Participated in code reviews and agile development processes.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Google Cloud Arcade Participant</h3>
+                        <h4>Google Cloud</h4>
+                        <div class="date">Dec 2022 - June 2024</div>
+                        <p>Participated in Google Cloud Arcade, a program that provides hands-on experience with Google Cloud technologies. Explored technologies such as Virtual Machines, Kubernetes, Google Storage, and Looker Studio.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Freelance Developer</h3>
+                        <h4>Self-employed</h4>
+                        <div class="date">2022 - Present</div>
+                        <p>Developed websites and applications for small businesses and startups. Specialized in front-end development using HTML, CSS, JavaScript, and modern frameworks.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Divider -->
+    <div class="section-divider"></div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <div class="section-title text-center mb-5" data-aos="fade-up">
+                <h2 class="neon-text">Get In Touch</h2>
+                <div class="line"></div>
+                <p class="lead mt-3">Have a question or want to work together? Drop me a message!</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-5 mb-4 mb-lg-0" data-aos="fade-right">
+                    <div class="contact-info">
+                        <h3>Contact Information</h3>
+                        <div class="contact-info-items">
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="contact-info-content">
+                                    <h5>Location</h5>
+                                    <p>Gorakhpur, Uttar Pradesh, India</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="contact-info-content">
+                                    <h5>Email</h5>
+                                    <p>theayushvishwakarma@gmail.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon">
+                                    <i class="fas fa-phone-alt"></i>
+                                </div>
+                                <div class="contact-info-content">
+                                    <h5>Phone</h5>
+                                    <p>(+91) 8418052019</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon">
+                                    <i class="fas fa-globe"></i>
+                                </div>
+                                <div class="contact-info-content">
+                                    <h5>Website</h5>
+                                    <p>www.yourwebsite.com</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-7" data-aos="fade-left">
+                    <div class="contact-form">
+                        <h3>Send Me A Message</h3>
+                        <form id="contactForm">
+                            <div class="row">
+                                <div class="col-md-6 form-group">
+                                    <input type="text" name="name" class="form-control" id="name" placeholder="Your Name" required>
+                                </div>
+                                <div class="col-md-6 form-group">
+                                    <input type="email" class="form-control" name="email" id="email" placeholder="Your Email" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" class="form-control" name="subject" id="subject" placeholder="Subject" required>
+                            </div>
+                            <div class="form-group">
+                                <textarea class="form-control" name="message" id="message" rows="5" placeholder="Your Message" required></textarea>
+                            </div>
+                            <div class="submit-button-container">
+                                <button type="submit" class="btn btn-contact">Send Message!</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-4 text-center">
+        <div class="container">
+            <div class="social-icons mb-4">
+                <a href="https://github.com/shiv21379" target="_blank" class="me-3"><i class="fab fa-github"></i></a>
+                    <a href="http://www.linkedin.com/in/ayush-vishwakarma-0a0b38263" target="_blank" class="me-3"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://www.instagram.com/_uniqueboy27/" target="_blank" class="me-3"><i class="fab fa-instagram"></i></a>
+                    <a href="mailto:ayushvishwakarma2932005@gmail.com" target="_blank" class="me-3"><i class="fas fa-envelope"></i></a>
+            </div>
+            <p>&copy; 2025 Ayush Vishwakarma. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Typed.js -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+</body>
+</html> 
