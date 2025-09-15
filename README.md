@@ -84,4 +84,4 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ---
 
-Created by [Your Name] | [Your Website/GitHub] 
+Created by Ayush Vishwakarma | https://portfolio-ayush-beta.vercel.app/
